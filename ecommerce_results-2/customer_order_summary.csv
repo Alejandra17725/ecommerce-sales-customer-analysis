@@ -1,0 +1,3 @@
+order_type,total_orders,customers,positive_sales_gbp,average_order_amount_gbp
+First observed order,4334,4334,1825536.42,421.21
+Subsequent order,14068,2829,6935530.23,493.0

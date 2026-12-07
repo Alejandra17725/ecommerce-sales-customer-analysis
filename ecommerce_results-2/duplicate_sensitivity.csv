@@ -1,0 +1,3 @@
+scenario,total_rows,positive_sale_amount_gbp,cancellation_amount_gbp,combined_signed_amount_gbp
+All source rows retained,541909,10666684.544,-896812.49,9769872.054
+Exact repetitions removed,536641,10642110.804000001,-893979.73,9748131.074000001
